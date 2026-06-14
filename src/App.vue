@@ -47,8 +47,7 @@ onUnmounted(() => io?.disconnect())
     <div class="w anim">
       <section class="hero">
         <p class="hero-top">
-          Colección de interfaces inspiradas en productos reales. Clones, landing pages y demos construidos con Vue —
-          listos para explorar.
+          Collection of interfaces inspired by real products. Clones, landing pages and demos built with Vue ready to explore.
         </p>
         <div>
           <h1 class="hero-wordmark">UI<br>INSPIRED</h1>
@@ -61,8 +60,8 @@ onUnmounted(() => io?.disconnect())
     <div class="w anim" id="projects">
       <section class="journal">
         <div class="journal-header">
-          <h2 class="journal-title">PROJECTS</h2>
-          <a href="https://leorengifodev.vercel.app/" target="_blank" rel="noopener" class="journal-link">Ver portfolio
+          <h2 class="journal-title">GALLERY</h2>
+          <a href="https://leorengifodev.vercel.app/" target="_blank" rel="noopener" class="journal-link">View portfolio
             →</a>
         </div>
         <div class="journal-grid">
@@ -98,12 +97,10 @@ onUnmounted(() => io?.disconnect())
         </div>
         <div class="about-right">
           <p>
-            UIInspired es un showcase de proyectos front-end inspirados en interfaces de marcas reconocidas. Cada demo
-            replica patrones de diseño, layout y experiencia de usuario del producto original.
+            UIInspired is a showcase of front-end projects inspired by interfaces of renowned brands. Each demo replicates design patterns, layouts, and user experiences of the original product.
           </p>
           <p>
-            Construido con Vue 3 y Vite. Sin frameworks CSS pesados — estilos propios, tokens de diseño y componentes
-            modulares para aprender haciendo clones reales.
+            Built with Vue 3 and Vite. No heavy CSS frameworks custom styles, design tokens, and modular components for learning by making real clones.
           </p>
         </div>
       </section>
@@ -119,7 +116,7 @@ onUnmounted(() => io?.disconnect())
         <div class="stats-grid">
           <div class="stat">
             <div class="stat-n">{{ projects.length }}<sup>+</sup></div>
-            <div class="stat-l">Proyectos en showcase</div>
+            <div class="stat-l">Projects showcase</div>
           </div>
           <div class="stat">
             <div class="stat-n">Vue<sup>3</sup></div>
@@ -131,7 +128,7 @@ onUnmounted(() => io?.disconnect())
           </div>
           <div class="stat">
             <div class="stat-n">0<sup>ms</sup></div>
-            <div class="stat-l">Build con Vite</div>
+            <div class="stat-l">Build with Vite</div>
           </div>
         </div>
       </section>
@@ -140,8 +137,8 @@ onUnmounted(() => io?.disconnect())
     <!-- Split -->
     <div class="split anim">
       <div class="scard">
-        <p class="scard-label">Categorías</p>
-        <h3 class="scard-title">TIPOS</h3>
+        <p class="scard-label">Categories</p>
+        <h3 class="scard-title">TYPES</h3>
         <div class="svc-list">
           <div v-for="c in components" :key="c.num" class="svc-item">
             <span>{{ c.name }}</span>
@@ -156,15 +153,15 @@ onUnmounted(() => io?.disconnect())
         <div class="ms-list">
           <div class="ms-item">
             <div class="ms-n">{{ projects.length }}<sup>+</sup></div>
-            <div class="ms-l">Demos publicadas</div>
+            <div class="ms-l">Demos</div>
           </div>
           <div class="ms-item">
             <div class="ms-n">5<sup>+</sup></div>
-            <div class="ms-l">Categorías de UI</div>
+            <div class="ms-l">UI Categories</div>
           </div>
           <div class="ms-item">
             <div class="ms-n">∞<sup></sup></div>
-            <div class="ms-l">Inspiración por venir</div>
+            <div class="ms-l">Inspiration</div>
           </div>
         </div>
       </div>
@@ -179,17 +176,17 @@ onUnmounted(() => io?.disconnect())
           <p class="contact-eyebrow">Get in touch &nbsp;·&nbsp; 04</p>
           <h2 class="contact-title">GET IN<br>TOUCH</h2>
           <p class="contact-sub">
-            ¿Te gustó algún proyecto? ¿Quieres colaborar o ver más demos? Visita el portfolio del desarrollador.
+            Did you like any projects? Do you want to collaborate or see more demos? Visit the developer's portfolio.
           </p>
           <a href="https://leorengifodev.vercel.app/" target="_blank" rel="noopener" class="contact-email">
             LEORENGIFODEV →
           </a>
         </div>
         <div class="contact-cta-block">
-          <p class="contact-cta-label">Enlaces rápidos</p>
-          <a href="#projects" class="contact-cta-btn">Ver proyectos →</a>
+          <p class="contact-cta-label">Quick links</p>
+          <a href="#projects" class="contact-cta-btn">View projects →</a>
           <a href="https://leorengifodev.vercel.app/" target="_blank" rel="noopener" class="contact-cta-btn outline">
-            Portfolio completo →
+            Portfolio →
           </a>
         </div>
       </section>
@@ -214,7 +211,7 @@ onUnmounted(() => io?.disconnect())
       </nav>
     </div>
     <div class="footer-bottom">
-      <p class="footer-copy">© 2026 UIInspired — Made with intention.</p>
+      <p class="footer-copy">© 2026 UIInspired — Made with Vue.</p>
       <p class="footer-tag">Built by Leo Rengifo &nbsp;·&nbsp; Colombia</p>
     </div>
   </footer>
